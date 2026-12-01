@@ -624,3 +624,5 @@ GCP Bigquery & AI
 	- BigQuery is crushing Snowflake on a few fronts:
 	- BigQuery is more optimized for wide tables and one big table data modeling. Snowflake pushes for more of a standard star schema approach. During my time in big tech, I found one big table to scale better for a lot of machine learning use cases. 
 	- you pay for bytes scanned in BigQuery instead of compute consumed like you do in Snowflake. This makes data modeling have an even bigger ROI
+- https://sharechat.com/blogs/engineering/bigquery-let-us-move-fast-here-s-how-we-kept-it-affordable
+	- BigQuery let us move fast. Here's how we kept it affordable.
