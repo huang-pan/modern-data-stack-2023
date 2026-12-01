@@ -9,7 +9,7 @@
   - [Course completion certificate June 18, 2026](https://www.udemy.com/certificate/UC-45b350c9-3c3c-4ea9-b963-43aac811fb34/)
 - Udemy AI Engineer Agentic Track: The Complete Agent & MCP Course
   - [Course completion certificate June 20, 2026](https://www.udemy.com/certificate/UC-667df04c-39e3-442a-9173-a23b00aa57c2/)
-
+- https://seattledataguy.substack.com/p/a-week-in-the-life-of-a-data-engineer
 
 #### Huang Pan's data architecture and engineering learning path for 2023.
 
