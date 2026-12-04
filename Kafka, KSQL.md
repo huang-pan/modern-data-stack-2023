@@ -128,6 +128,12 @@
         - **at most once**
             - message can only be read once, then it is deleted
         - **exactly once**
+	- Kafka supports three delivery guarantees. Which one you get depends mostly on producer settings and when consumers commit offsets.
+	  - | Guarantee     | Meaning                                     | Risk                                 |
+		| ------------- | ------------------------------------------- | ------------------------------------ |
+		| At most once  | Each message is delivered zero or one times | Messages can be lost                 |
+		| At least once | Each message is delivered one or more times | Duplicates are possible              |
+		| Exactly once  | Each message's effect is applied once       | Higher overhead, and limits on scope |
 - Brokers
     - kafka cluster composed of multiple brokers \(servers\)
         - connect to any broker \(bootstrap server\) \-\-\> connect to entire cluster
