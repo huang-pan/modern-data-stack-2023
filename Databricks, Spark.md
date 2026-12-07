@@ -5,6 +5,9 @@
 - For Databricks on Azure: https://github.com/huang-pan/modern-data-stack-2023/blob/main/Azure%20Data%2C%20ML%20Engineer.md
 - Also see MLOps on Azure Databricks section: https://github.com/huang-pan/modern-data-stack-2023/blob/main/MLOps.md
 - Similarities and differences of Spark, Dask, and Ray https://www.youtube.com/watch?v=YpFACw3g0AY
+	- https://www.snowflake.com/en/blog/engineering/distributed-ml-without-the-overhead--how-snowflake-optimizes-ray/
+ 		- Spark: workers report only to the driver
+		- Ray: workers communicate peer to peer
 ![Screenshot_20240802-152116_YouTube](https://github.com/user-attachments/assets/115a9a69-7bda-467a-afed-b20eaf63e791)
 
 ## Udemy Spark
