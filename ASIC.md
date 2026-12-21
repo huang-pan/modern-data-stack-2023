@@ -17,6 +17,7 @@
   - Everything you need to understand why LLM decode waits on memory, and how a dataflow chip removes that wait. It covers the memory-bandwidth ceiling, kernel boundaries, the limits of kernel fusion, spatial mapping, memory tiers, disaggregated prefill and decode, and a hands-on speed test of GLM-5.3, a Mixture-of-Experts model on SambaNova Cloud.
 - https://blog.dailydoseofds.com/p/build-a-real-time-hotel-booking-voice
   - ​Where does all the VRAM go during LLM inference?
+  - https://blog.dailydoseofds.com/p/where-does-all-the-vram-go-during
 - https://theaiengineer.substack.com/p/what-is-cuda
 - What Is Single Instruction Multiple Data and the Role of SIMD in Boosting OLAP Database Efficiency https://www.youtube.com/watch?v=kZ3rgRYj_-Y
 - https://nvmexpress.org/specification/nvme-over-pcie-transport-specification/
