@@ -22,6 +22,7 @@
 - What Is Single Instruction Multiple Data and the Role of SIMD in Boosting OLAP Database Efficiency https://www.youtube.com/watch?v=kZ3rgRYj_-Y
 - https://nvmexpress.org/specification/nvme-over-pcie-transport-specification/
 - https://www.jepeake.com/ai-chip-architectures
+- https://blog.dailydoseofds.com/i/222635654/prefix-aware-llm-routing-clearly-explained
 - https://blog.dailydoseofds.com/p/why-temperature-0-isnt-deterministic
   - Why LLM inference is non-deterministic: order of arithmetic operations matter
 
