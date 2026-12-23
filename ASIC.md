@@ -25,6 +25,7 @@
 - https://blog.dailydoseofds.com/i/222635654/prefix-aware-llm-routing-clearly-explained
 - https://blog.dailydoseofds.com/p/why-temperature-0-isnt-deterministic
   - Why LLM inference is non-deterministic: order of arithmetic operations matter
+- https://blog.dailydoseofds.com/p/a-full-walkthrough-on-multimodal?open=false#%C2%A7a-tricky-llm-interview-question
 - https://blog.dailydoseofds.com/p/the-next-ai-inference-architecture 
 	- optimize HBM usage for decode
 
