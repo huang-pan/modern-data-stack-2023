@@ -10,4 +10,4 @@
 # Misc Notes
 - [AI Education.pdf](https://github.com/user-attachments/files/36879121/AI.Education.pdf)
 - [Practical MDS AI.pdf](https://github.com/user-attachments/files/36879132/Practical.MDS.AI.pdf)
-- [Data & AI platforms.pdf](https://github.com/user-attachments/files/32545332/Data.AI.platforms.pdf)
+- [Data & AI platforms.pdf](https://github.com/user-attachments/files/36879138/Data.AI.platforms.pdf)
