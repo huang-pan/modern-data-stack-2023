@@ -10,6 +10,7 @@
 - https://blog.dailydoseofds.com/p/how-work-is-organized-inside-a-gpu
 - https://blog.dailydoseofds.com/p/a-model-decision-is-only-as-safe
   - How LLM inference uses GPU memory
+- https://blog.dailydoseofds.com/p/how-vllm-works-step-by-step
 - https://blog.dailydoseofds.com/p/6-parallelism-strategies-for-llm
   - multi-GPU inference, how GPU memory is used across the different GPUs
 - https://theaiengineer.substack.com/p/what-is-a-gpu-kernel
